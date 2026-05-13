@@ -100,7 +100,7 @@ export default function LoginPage() {
             <Sparkles className="h-7 w-7" />
           </div>
 
-          <h1 className="text-4xl font-black tracking-tight">SiteFlow AI</h1>
+          <h1 className="text-4xl font-black tracking-tight">Azfar AI</h1>
           <p className="mt-3 text-sm leading-6 text-slate-300">
             Generate premium websites, preview them live, save projects, and
             download clean files.

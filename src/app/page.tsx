@@ -54,7 +54,7 @@ export default function HomePage() {
           </div>
 
           <div>
-            <p className="text-lg font-black tracking-tight">SiteFlow AI</p>
+            <p className="text-lg font-black tracking-tight">Azfar AI</p>
             <p className="text-xs text-slate-400">AI Website Generator</p>
           </div>
         </Link>
@@ -139,7 +139,7 @@ export default function HomePage() {
           </h1>
 
           <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-300">
-            SiteFlow AI helps users create polished, functional websites with
+            Azfar AI helps users create polished, functional websites with
             live preview, saved projects, downloadable ZIP files, and a free
             generation limit built for SaaS monetization.
           </p>

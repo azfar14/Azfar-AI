@@ -126,7 +126,7 @@ export default function DashboardPage() {
 
           <p className="mt-4 max-w-2xl text-base leading-7 text-slate-300">
             Preview, download, and manage every website you created with
-            SiteFlow AI.
+            Azfar AI.
           </p>
         </section>
 
